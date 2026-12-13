@@ -42,7 +42,7 @@ func handleRoot(w http.ResponseWriter, r *http.Request) {
 	}
 	hostname, _ := os.Hostname()
 	writeJSON(w, http.StatusOK, map[string]any{
-		"message":  getEnv("APP_MESSAGE", "Hello from Docker + Go!"),
+		"message":  getEnv("APP_MESSAGE", "Hello from CI/CD v2!"),
 		"env":      getEnv("APP_ENV", "development"),
 		"hostname": hostname,
 		"time":     time.Now().Format(time.RFC3339),
