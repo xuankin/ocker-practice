@@ -1,0 +1,4 @@
+local-data/
+data/
+*.exe
+*.test
